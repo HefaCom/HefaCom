@@ -301,7 +301,7 @@ I'm open to working with individuals, startups, businesses, research teams and o
   <a href="https://www.bitworkske.com/">
     <img src="https://img.shields.io/badge/BITWORKS-Explore%20Our%20Work-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="BitWorks" />
   </a>
-  <a href="https://bitworks-three.vercel.app/">
+  <a href="https://www.bitworkske.com/portfolio">
     <img src="https://img.shields.io/badge/PORTFOLIO-View%20My%20Work-2563EB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
 </p>
