@@ -1,8 +1,6 @@
 <!--
-  BEFORE YOU PUBLISH
-  1. Search this file for {{ and replace every placeholder with a real number or fact.
-     If you can't back a number up, delete that cell. Fake metrics cost more trust than they win.
-  2. Replace the two placeholder links: cal.com/your-handle and wa.me/254XXXXXXXXX
+  Figures, links and contact details in this file come from bitworkske.com (checked 21 Dec 2026).
+  If you change a number on the site, change it here too.
 -->
 
 <div align="center">
@@ -13,14 +11,14 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3200&pause=1000&color=38BDF8&center=true&vCenter=true&width=700&height=45&lines=Dashboards+your+leadership+actually+opens.;M-Pesa+payments+that+reconcile+themselves.;Portals+your+team+stops+working+around.;AI+that+does+real+work%2C+not+demos." alt="Dashboards your leadership actually opens. M-Pesa payments that reconcile themselves. Portals your team stops working around. AI that does real work, not demos." />
 
-**Full-stack engineer · Power BI & statistics · AI and M-Pesa automation**
-🇰🇪 Kenya · Working remotely with teams worldwide
+**Founder of [BitWorks](https://www.bitworkske.com/) · Full-stack engineer · Power BI & statistics · AI and M-Pesa automation**
+🇰🇪 Nairobi, Kenya · Working with teams across East Africa, the UK and the US
 
-🟢 **Taking on new projects from {{ Month Year }}**
+🟢 **Scoped quote within 24 hours** · Mutual NDA from day one · 100% code & IP ownership
 
 <p>
-  <a href="https://cal.com/your-handle"><img src="https://img.shields.io/badge/Book%20a%20Free%20Call-Pick%20a%20Time-0284C7?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a free call" /></a>
-  <a href="https://wa.me/254XXXXXXXXX?text=Hi%20Hezron%2C%20I%27d%20like%20to%20discuss%20a%20project."><img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp" /></a>
+  <a href="https://www.bitworkske.com/book-a-call"><img src="https://img.shields.io/badge/Book%20a%20Discovery%20Call-30%20Minutes-0284C7?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a 30-minute discovery call" /></a>
+  <a href="https://wa.me/254707615535?text=Hi%20Hezron%2C%20I%27d%20like%20to%20discuss%20a%20project."><img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp" /></a>
   <a href="mailto:okokohhezron254@gmail.com?subject=Project%20enquiry"><img src="https://img.shields.io/badge/Email-Send%20a%20Brief-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me a project brief" /></a>
 </p>
 
@@ -35,8 +33,8 @@ Most developers don't read the data. Most analysts don't ship software. I do bot
 | | |
 |---|---|
 | 🧮 **Engineer + analyst** | Applied Statistics and IT background. I design for the numbers you'll need to report before I write the first line of code. |
-| 🔁 **Idea to production** | Requirements, build, deployment (Docker, Linux VPS, Nginx/Traefik, SSL) and ongoing maintenance, with one person accountable. |
-| 🇰🇪 **Local fluency, global reach** | M-Pesa/Daraja integration, SACCO and Chama workflows, WhatsApp-first operations, and comfortable working across time zones. |
+| 🔁 **Idea to production** | Requirements, build, deployment (Docker, Linux, AWS, Nginx/Traefik, SSL) and maintenance, with one person accountable. You receive clean repositories, schemas and cloud accounts under your own ownership, with no vendor lock-in. |
+| 🇰🇪 **Local fluency, global reach** | Production experience with Safaricom Daraja (STK, C2B, B2C), KRA eTIMS and KoboToolbox/ODK, plus daily working overlap with East Africa, the UK and US East Coast mornings. |
 
 ---
 
@@ -44,55 +42,58 @@ Most developers don't read the data. Most analysts don't ship software. I do bot
 
 | If this is you… | I build… | So you can… |
 |---|---|---|
-| Your team runs on spreadsheets, WhatsApp threads and paper | Custom business systems, staff and member portals, multi-tenant platforms | Work from one source of truth, with the right access for each person |
-| Collecting and reconciling payments eats hours every week | M-Pesa/Daraja workflows with automatic verification and notifications | Get paid faster and stop reconciling by hand |
+| Your team runs on spreadsheets, WhatsApp threads and paper | Custom business systems, staff and member portals, SACCO platforms, multi-tenant apps | Work from one source of truth, with the right access for each person |
+| Collecting and reconciling payments eats hours every week | M-Pesa/Daraja workflows with automatic verification and reconciliation (for example, a fixed-scope 14-day STK Push sprint) | Get paid faster and stop matching payments by hand |
+| You must issue KRA eTIMS-compliant invoices | eTIMS (OSCU & VSCU) integrations with your POS, ERP or custom system | Stay compliant without double entry |
 | You have data but no clear answers | Power BI dashboards, KPI tracking, survey and statistical analysis | Decide on evidence, not instinct |
-| You want AI inside your product or operations | LLM integrations, assistants, document-processing workflows | Automate repetitive knowledge work |
-| Donors or boards want proof of results | M&E frameworks, indicator tracking, reporting dashboards | Report outcomes with confidence |
+| You want AI inside your product or operations | Private RAG pipelines, LLM integrations, assistants, document workflows | Automate repetitive knowledge work |
+| Donors or boards want proof of results | M&E systems, KoboToolbox/ODK pipelines, indicator tracking and reporting dashboards (for example, a 30-day M&E core build) | Report outcomes with confidence |
 | You have an idea and need it live | MVPs, SaaS platforms and mobile apps, deployed and maintained | Test with real users, fast |
-
-**Domains I know well:** SACCOs & Chamas · schools · nonprofits & M&E · research & surveys · SMEs & startups
 
 ---
 
 ## Results
 
-<!-- Replace each {{ }} with a real, defensible number. Delete any cell you can't support. -->
-
 <div align="center">
 <table>
   <tr>
-    <td align="center"><h3>{{ N }}+</h3><sub>projects delivered</sub></td>
-    <td align="center"><h3>{{ N }} hrs</h3><sub>manual work automated per month</sub></td>
-    <td align="center"><h3>{{ N }}</h3><sub>survey responses analysed</sub></td>
-    <td align="center"><h3>{{ N }}</h3><sub>dashboards in daily use</sub></td>
+    <td align="center"><h3>16+</h3><sub>client platforms delivered</sub></td>
+    <td align="center"><h3>$45M+</h3><sub>transaction volume scaled</sub></td>
+    <td align="center"><h3>4.9 / 5</h3><sub>client satisfaction rating</sub></td>
+    <td align="center"><h3>8+ yrs</h3><sub>building production software</sub></td>
   </tr>
 </table>
 </div>
 
-| Project | The problem | What I built | Result |
+| Project | The challenge | What I built | Result |
 |---|---|---|---|
-| **{{ SACCO / Chama platform }}** | Contributions and loans tracked manually | Member portal, payment integration, financial reporting | **{{ e.g. hours saved per week, arrears reduced by X% }}** |
-| **{{ Customer satisfaction study }}** | Leadership lacked clear, defensible service insight | Survey design, SPSS analysis, executive presentation | **{{ e.g. respondents analysed, recommendations adopted }}** |
-| **{{ M&E or BI dashboard }}** | Project data scattered across files, slow reporting | Indicator tracking and interactive dashboard | **{{ e.g. reporting time cut from X days to Y }}** |
-| **{{ School management system }}** | Records, fees and communication handled separately | Unified admin, finance and academic workflows | **{{ e.g. schools or students onboarded }}** |
+| **[Penta-O SACCO](https://www.bitworkske.com/portfolio/pentao-sacco)** · FinTech · [Live ↗](https://play.google.com/store/apps/details?id=com.pentaosacco.startup) | Paper ledgers and multi-day loan approvals | Mobile SACCO suite with digital KYC, automated loan workflows, 4-tier role-based access and 24/7 member self-service (React Native, Firebase) | **100%** of paper records digitised · **90%** faster loan processing |
+| **[ChamaConnect SACCO Suite](https://www.bitworkske.com/portfolio/chamac-connect-sacco)** · SACCO | Hours spent matching M-Pesa payments by hand, plus dividend discrepancies | M-Pesa STK collections, webhook reconciliation, one-click dividends and audit logs (Next.js, PostgreSQL) | **70%** admin time saved · **0.5%** reconciliation variance · **3x** faster loan disbursement |
+| **[MediConsult](https://www.bitworkske.com/portfolio/mediconsult)** · HealthTech · [Live ↗](https://www.mediconsulteg.com/) | Patient no-shows and slow front-desk intake | Online booking, M-Pesa billing and automated SMS reminders (React, Node.js, MongoDB) | **60%** fewer missed appointments · **40%** faster patient processing · **200%** more online bookings |
+| **[AgriTech Analytics](https://www.bitworkske.com/portfolio/agritech-analytics)** · AgriTech · [Live ↗](https://agritech.co.ke/) | Post-harvest crop loss and limited supply chain visibility | Real-time analytics and demand prediction (Python, TensorFlow, React, PostgreSQL) | **50%** less waste · **35%** revenue increase |
+| **[AidTrack](https://www.bitworkske.com/portfolio/aidtrack-nonprofit)** · Nonprofit | Manual programme and donor reporting | Donor portals, programme tracking and transparency reports (Next.js, Hasura, PostgreSQL) | **60%** reporting time saved · **3x** donor engagement |
 
-👉 More work: **[BitWorks portfolio](https://www.bitworkske.com/portfolio)** · or browse my **[pinned repositories](https://github.com/HefaCom?tab=repositories)** below.
+**Also shipped:** [HaoSwipe](https://www.bitworkske.com/portfolio/haoswipe-real-estate) (real estate discovery app) · [Qrivo](https://www.bitworkske.com/portfolio/qrivo-qr-intelligence-platform) (dynamic QR platform) · [RoadReady Kenya](https://play.google.com/store/apps/details?id=com.roadreadykenya.app) (offline NTSA exam app)
+
+🛠️ **Try it now, free:** [Daraja Error Decoder](https://www.bitworkske.com/tools/daraja-error-decoder) · [Kenya Payroll Calculator](https://www.bitworkske.com/tools/payroll-calculator)
+
+👉 All 18 projects: **[BitWorks portfolio](https://www.bitworkske.com/portfolio)**
 
 ---
 
 ## How we'll work together
 
-1. **A free 20-minute call.** You describe the problem. I ask the questions that matter and tell you honestly if I'm the right fit.
-2. **A written scope.** Clear deliverables, milestones and a quote before any work starts.
-3. **Build in visible steps.** Regular demos so you see progress early and steer before it's expensive.
+1. **A 30-minute discovery call.** You describe the problem. I ask the questions that matter. A mutual NDA is available before we discuss details.
+2. **Blueprint and quote.** I map the data model, security boundaries, M-Pesa/API contracts and milestones before production code, and send a scoped quote within 24 hours.
+3. **Sprints with weekly demos.** You see working software every week, with automated QA and CI/CD checks running throughout.
+4. **Clean handover.** Repositories, database schemas and cloud accounts go to your organisation. You own 100% of the code and IP.
 
 ---
 
 ## Toolkit
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,java,react,nextjs,tailwind,nodejs,express,flask,firebase,supabase,mysql,postgres,docker,linux,nginx,git,figma&perline=10" alt="Languages, frameworks, databases and infrastructure tools" />
+  <img src="https://skillicons.dev/icons?i=python,javascript,typescript,php,java,react,nextjs,tailwind,nodejs,express,flask,firebase,supabase,mysql,postgres,docker,linux,nginx,aws,git,figma&perline=11" alt="Languages, frameworks, databases and infrastructure tools" />
 </p>
 
 <p>
@@ -103,7 +104,9 @@ Most developers don't read the data. Most analysts don't ship software. I do bot
   <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n" />
   <img src="https://img.shields.io/badge/M--Pesa%20Daraja-4CAF50?style=flat-square" alt="M-Pesa Daraja API" />
-  <img src="https://img.shields.io/badge/LLM%20Integrations-7C3AED?style=flat-square&logo=openai&logoColor=white" alt="LLM integrations" />
+  <img src="https://img.shields.io/badge/KRA%20eTIMS-B91C1C?style=flat-square" alt="KRA eTIMS" />
+  <img src="https://img.shields.io/badge/KoboToolbox%20%26%20ODK-0EA5E9?style=flat-square" alt="KoboToolbox and ODK" />
+  <img src="https://img.shields.io/badge/LLM%20%26%20RAG-7C3AED?style=flat-square&logo=openai&logoColor=white" alt="LLM and RAG pipelines" />
 </p>
 
 ---
@@ -115,8 +118,8 @@ Most developers don't read the data. Most analysts don't ship software. I do bot
 **Send me two lines on what's slowing you down. I'll tell you straight whether I can help, and what I'd do first.**
 
 <p>
-  <a href="https://cal.com/your-handle"><img src="https://img.shields.io/badge/Book%20a%20Free%20Call-Pick%20a%20Time-0284C7?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a free call" /></a>
-  <a href="https://wa.me/254XXXXXXXXX?text=Hi%20Hezron%2C%20I%27d%20like%20to%20discuss%20a%20project."><img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp" /></a>
+  <a href="https://www.bitworkske.com/book-a-call"><img src="https://img.shields.io/badge/Book%20a%20Discovery%20Call-30%20Minutes-0284C7?style=for-the-badge&logo=googlecalendar&logoColor=white" alt="Book a 30-minute discovery call" /></a>
+  <a href="https://wa.me/254707615535?text=Hi%20Hezron%2C%20I%27d%20like%20to%20discuss%20a%20project."><img src="https://img.shields.io/badge/WhatsApp-Message%20Me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Message me on WhatsApp" /></a>
   <a href="mailto:okokohhezron254@gmail.com?subject=Project%20enquiry"><img src="https://img.shields.io/badge/Email-Send%20a%20Brief-DC2626?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me a project brief" /></a>
 </p>
 
