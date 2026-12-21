@@ -129,15 +129,38 @@ Most developers don't read the data. Most analysts don't ship software. I do bot
 
 ---
 
-<details>
+<details open>
 <summary><b>📊 GitHub activity</b></summary>
 <br />
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=HefaCom&show_icons=true&include_all_commits=true&rank_icon=github&hide_border=true&theme=tokyonight" alt="GitHub statistics" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HefaCom&layout=compact&hide_border=true&theme=tokyonight" alt="Most used languages" />
-  <br />
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=HefaCom&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
+
+<p>
+  <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FHefaCom&query=%24.public_repos&label=Public%20repos&logo=github&color=0284C7&style=for-the-badge" alt="Public repositories" />
+  <img src="https://img.shields.io/badge/On%20GitHub%20since-2021-0F766E?style=for-the-badge&logo=github" alt="On GitHub since 2021" />
+</p>
+
+<table>
+  <tr>
+    <td valign="top">
+      <img src="https://github-readme-stats.vercel.app/api?username=HefaCom&show_icons=true&include_all_commits=true&hide=issues,contribs&rank_icon=github&hide_border=true&theme=tokyonight&custom_title=Engineering%20Activity" alt="GitHub statistics" />
+    </td>
+    <td valign="top">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HefaCom&layout=compact&langs_count=6&hide=batchfile&exclude_repo=Microsoft-Activation-Scripts&hide_border=true&theme=tokyonight&custom_title=Most%20Used%20Languages" alt="Most used languages" />
+    </td>
+  </tr>
+</table>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=HefaCom&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
+
+<br />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HefaCom/HefaCom/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HefaCom/HefaCom/output/github-snake.svg" />
+  <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/HefaCom/HefaCom/output/github-snake.svg" />
+</picture>
+
 </div>
 
 </details>
